@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Default",
+        "temperature": 0.7,
+        "num_predict": 150,
+        "response_time": 30.16,
+        "output_words": 107,
+        "answer": "Retrieval Augmented Generation (RAG) is a type of natural language processing (NLP) technique that combines the strengths of both retrieval-based and generation-based models to generate text. Here's an explanation of RAG, its working process, advantages, and a practical example:\n\n**Meaning:**\nRAG is a hybrid model that combines the strengths of two types of models: retrieval-based models and generation-based models. Retrieval-based models are designed to retrieve relevant information from a database or knowledge graph, while generation-based models are designed to generate text based on the retrieved information.\n\n**Working Process:**\nThe working process of RAG can be broken down into the following steps:\n\n1. **Retrieval**: The RAG model retrieves",
+        "error": null
+    },
+    {
+        "name": "Low Temperature",
+        "temperature": 0.2,
+        "num_predict": 150,
+        "response_time": 18.46,
+        "output_words": 110,
+        "answer": "Retrieval Augmented Generation (RAG) is a type of deep learning model that combines the strengths of retrieval-based models and generation-based models to generate new text. The term \"RAG\" was coined by the paper \"RAG: Retrieval-Augmented Generation for Text Generation\" by Gu et al. in 2020.\n\n**Meaning:**\nRAG is a model that uses a retrieval mechanism to retrieve relevant information from a large corpus of text, and then uses this retrieved information to generate new text. The model consists of two main components: a retrieval layer and a generation layer.\n\n**Working Process:**\nThe working process of RAG can be summarized as follows:\n\n1. **Text Encoding**: The input text is encoded into",
+        "error": null
+    },
+    {
+        "name": "Short Output",
+        "temperature": 0.7,
+        "num_predict": 75,
+        "response_time": 9.38,
+        "output_words": 54,
+        "answer": "Retrieval Augmented Generation (RAG) is a text generation technique that combines the strengths of retrieval-based models and generative models to produce high-quality text outputs. The term \"Retrieval Augmented\" refers to the process of retrieving relevant information from a database or knowledge graph to enhance the generation process.\n\n**Meaning:**\nRAG is a hybrid approach that",
+        "error": null
+    },
+    {
+        "name": "Long Output",
+        "temperature": 0.7,
+        "num_predict": 250,
+        "response_time": 30.2,
+        "output_words": 179,
+        "answer": "Retrieval Augmented Generation (RAG) is a deep learning-based approach that combines the strengths of retrieval-based models and generative models to generate new text. Here's a breakdown of RAG:\n\n**Meaning:**\nRAG stands for Retrieval Augmented Generation, which refers to a technique that uses a retrieval-based model to generate new text by retrieving relevant information from a large corpus and then fine-tuning a generative model to produce coherent and contextual text.\n\n**Working Process:**\n\n1. **Retrieval Stage:** The RAG model uses a retrieval-based model, such as a neural network-based search engine, to retrieve relevant documents or passages from a large corpus that are most similar to the input query or prompt.\n2. **Augmentation Stage:** The retrieved documents are then fed into a generative model, such as a transformer-based language model, which uses the retrieved information as input to generate new text.\n3. **Post-processing Stage:** The generated text is then fine-tuned using a post-processing technique, such as sentence ranking or fluency evaluation, to ensure that the output is coherent, contextual, and engaging.\n\n**Advantages:**\n\n1. **Improved Coherence:** RAG can generate text that is more",
+        "error": null
+    }
+]
