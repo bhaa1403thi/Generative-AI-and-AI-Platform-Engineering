@@ -1,0 +1,6 @@
+numpy
+requests
+sentence-transformers
+fastapi
+uvicorn
+pydantic
